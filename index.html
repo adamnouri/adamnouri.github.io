@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adam Nouri — Software engineer in Boston</title>
+<meta name="description" content="Adam Nouri, computer science student at UMass Boston. Projects in education, databases and basketball.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#20231f;--blue:#164ba0;--rule:#c9c9bf}
+body{margin:auto;padding:0 5vw;max-width:1180px;background:#faf9f4;color:var(--ink);font:1.0625rem/1.55 'Helvetica Neue',Arial,sans-serif}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{color:#91391c}
+nav,footer,.links{display:flex;align-items:center;gap:1.45rem;flex-wrap:wrap}
+nav,footer{font-size:.96rem;padding:1.55rem 0;border-bottom:1px solid var(--rule)}
+nav span{margin-right:auto;font:italic bold 1.85rem Georgia,serif;letter-spacing:-.09em;color:var(--blue)}
+nav a,footer a{text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+header{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:4.4rem 0 4rem;gap:2%}
+h1,h3{font:normal 2.1rem/1.1 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0}
+h1{font-size:clamp(4rem,7.5vw,6.25rem);letter-spacing:-.064em;line-height:1}
+p{margin:.8em 0 1em;max-width:63ch}
+header p{font-size:1.15rem;max-width:43ch;margin:1.3rem 0}
+header img{width:100%}
+h2{font-size:1rem;letter-spacing:.01em;font-weight:500;border-bottom:1px solid var(--ink);padding-bottom:.65rem;margin:0}
+article{display:grid;grid-template-columns:26% 1fr;gap:5%;padding:2.7rem 0;border-bottom:1px solid var(--rule);align-items:center}
+article:last-child{border:0}
+article svg{width:90%;justify-self:center;color:var(--blue);max-width:230px}
+.links{font-size:1rem;gap:1.4rem}
+time{font-size:1rem;color:#565850}
+footer{border-top:1px solid var(--ink);border-bottom:0;padding-bottom:3rem}
+footer a:first-child{margin-right:auto}
+@media(max-width:760px){
+body{padding:0 6vw}nav,footer{gap:1rem;font-size:.9rem}header{display:block;padding:3rem 0 1.8rem}header img{display:block;max-width:460px;margin:1.25rem auto 0}h1{font-size:clamp(3rem,14vw,5rem)}header p{font-size:1.07rem}
+article{display:flex;flex-direction:column;align-items:start;gap:1rem;padding:2rem 0}article svg{width:155px;align-self:center}h3{font-size:1.85rem}footer{display:grid}
+}
+</style>
+<style>
+aside{border-top:1px solid var(--ink);padding:3rem 0}
+aside h2{border:0;font:normal 2.5rem Georgia,serif;letter-spacing:-.05em;padding:0}
+@media(max-width:760px){aside{padding:2rem 0}nav{gap:.8rem}nav a{font-size:.86rem}}
+</style></head>
+<body>
+<nav aria-label="Main"><span>AN</span><a href="#work">Projects</a><a href="Adam-Nouri.pdf">Résumé</a><a href="#about">About</a></nav>
+<header><div>
+<h1>Adam Nouri</h1>
+<p>I’m a computer science student at UMass Boston. I build software for classrooms and contribute to a database engine written in Rust.</p>
+<p>I’ll spend summer 2027 at LinkedIn in Mountain View as a software engineering intern.</p>
+<div class="links"><a href="https://github.com/adamnouri">GitHub</a><a href="https://www.linkedin.com/in/adamnouri0/">LinkedIn</a></div>
+</div><img src="boston.svg" alt="Ink drawing of sailboats on the Charles River with Boston’s Back Bay skyline behind them"></header>
+<main>
+<section id="work"><h2>Selected projects</h2>
+<article>
+<svg viewBox="0 0 240 146" aria-hidden="true" fill="#faf9f4" stroke="currentColor" stroke-width="1.5">
+<path fill="none" d="M15 74L65 22 122 71 68 124 15 74 122 71 171 20 226 72 178 125 122 71 226 72M65 22L68 124M171 20L178 125"/>
+<path stroke-dasharray="3 4" d="M65 22L171 20M68 124L178 125"/>
+<g fill="currentColor"><circle cx="15" cy="74" r="7"/><circle cx="65" cy="22" r="10"/><circle cx="122" cy="71" r="12"/></g>
+<circle cx="68" cy="124" r="9"/><circle cx="171" cy="20" r="7"/><circle cx="226" cy="72" r="8"/><circle cx="178" cy="125" r="10"/>
+<circle cx="122" cy="71" r="17" fill="none"/>
+</svg>
+<div><h3>Docere</h3>
+<p>I built an AI tutor used by more than 100 students and teachers. One question kept coming up for me: if a student gets stuck, which earlier concept should they revisit?</p>
+<p>I made a separate 3D map to explore that question. It shows how computer science topics depend on each other, using simulated classroom data.</p>
+<div class="links"><a href="https://adamnouri.github.io/docere-knowledge-graph/">Explore the map</a><a href="https://github.com/adamnouri/docere-knowledge-graph">Source code</a></div></div></article>
+<article>
+<svg viewBox="0 0 240 146" aria-hidden="true" fill="#faf9f4" stroke="currentColor" stroke-width="1.5">
+<defs><g id="layer"><path d="M26 42 133 8 213 37 106 73Z M26 42V54L106 86 213 49V37L106 73V86"/><path d="M47 35 127 66M68 29 149 59M90 22 171 51M112 15 192 44"/></g></defs>
+<use href="#layer" y="51"/><use href="#layer" y="26"/><use href="#layer"/><path fill="currentColor" d="M68 29 90 22 171 51 149 59Z"/></svg>
+<div><h3>youdaheDB</h3>
+<p>How do you prove a database skipped a disk read? In a test for this Rust storage engine, I removed the backing file and looked up a missing key twice.</p>
+<p>With a Bloom filter, the engine could tell the key was absent. With the filter off, it tried to read the file and hit the expected error.</p>
+<div class="links"><a href="https://github.com/Youdahe123/youdaheDB/pull/88">Read the test</a><a href="https://github.com/Youdahe123/youdaheDB/pull/63/files">Concurrent reads</a></div></div></article>
+<article>
+<svg viewBox="0 0 240 146" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="8" y="13" width="224" height="120"/><circle cx="120" cy="73" r="15"/><path d="M120 13V133"/>
+<defs><g id="court"><path d="M8 20H49A57 57 0 0 1 49 126H8M8 54H53V92H8M18 65V81"/><circle cx="53" cy="73" r="14"/><circle cx="22" cy="73" r="3"/></g></defs><use href="#court"/><use href="#court" transform="translate(240 0) scale(-1 1)"/>
+</svg><div><h3>NBA predictions</h3>
+<p>I used historical game data to predict matchups and simulated the playoffs to estimate each team’s chances. I also cut API response times from 3 seconds to 200 milliseconds with PostgreSQL indexes, caching and changes to the Spring Boot endpoints.</p>
+<a href="https://github.com/adamnouri/first-website">Source code</a></div></article></section>
+<section><h2>Experience</h2>
+<article><time>Summer 2027</time><div><h3>LinkedIn</h3>Incoming Software Engineering Intern · Mountain View, CA</div></article>
+<article><time>Summer 2026</time><div><h3>Liberty Mutual</h3>Software Engineering Intern · Boston, MA<p>I combined litigation records and industry classifications in a tool that helped underwriters identify opportunities in about half the time.</p></div></article></section>
+<aside id="about"><div><h2>About me</h2>
+<p>My path into tech started behind the counter at Starbucks and on the sales floor at Arc’teryx. At Starbucks, I learned how to make someone feel heard even when there was a line out the door. At Arc’teryx, helping someone pick a jacket meant asking where they were headed and what they’d be doing there.</p>
+<p>That’s what drew me to tech. I still get to ask questions and figure out what someone needs. Now I get to build the thing I wish I could hand them.</p>
+<p>I’m looking for a remote internship in spring 2027. For fall 2027, I’m open to working remotely or relocating.</p><a href="mailto:adamnouri32706@gmail.com">adamnouri32706@gmail.com</a></div></aside></main>
+<footer><a href="#">Back to top</a><a href="Adam-Nouri.pdf">Résumé</a><a href="https://github.com/adamnouri">GitHub</a></footer>
+</body></html>
